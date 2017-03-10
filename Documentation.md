@@ -3,7 +3,8 @@
 A Chrome extension that enables cross-origin resource sharing (CORS). 
 
 
-Download link: 
+Download link:
+ 
 https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en
 
 ***
