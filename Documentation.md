@@ -1,14 +1,3 @@
-## Install CORS
-
-A Chrome extension that enables cross-origin resource sharing (CORS). 
-
-
-Download link:
-https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en
-
-***
-
-
 ## index.html 
 used simply to load dependencies, and setup a simple sidebar and page for us to later populate(). 
 We just used bootstrap for some quick styling, nothing fancy.
